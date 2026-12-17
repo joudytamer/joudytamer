@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ✨ Joudy Tamer
+#  Joudy Tamer
 
 ### Creative Digital Creator
 **AI-Assisted Web Development | E-Learning | Educational Technology**
@@ -21,7 +21,7 @@
 
 ---
 
-## 👋 About Me
+##  About Me
 
 I'm a final-year **Educational Technology student at Alexandria University**, passionate about combining creativity, technology, and Artificial Intelligence to build meaningful digital experiences.
 
@@ -29,31 +29,31 @@ I enjoy transforming ideas into real projects, exploring new technologies, and c
 
 My workflow combines creative thinking, visual design, and AI-assisted development — from the initial concept and planning to implementation, testing, and improvement.
 
-- 🎓 Final-year Educational Technology student at Alexandria University.
-- 🌐 Interested in web development and website creation.
-- 🤖 Passionate about AI-powered creativity and digital content.
-- 📚 Interested in e-learning and instructional design.
-- 🎨 Enjoy UI/UX design, branding, colors, and typography.
-- 💡 Love transforming creative ideas into practical projects.
-- 🤝 Enjoy teamwork, leadership, and collaboration.
-- 🌱 Always learning and exploring new technologies.
+-  Final-year Educational Technology student at Alexandria University.
+-  Interested in web development and website creation.
+-  Passionate about AI-powered creativity and digital content.
+-  Interested in e-learning and instructional design.
+-  Enjoy UI/UX design, branding, colors, and typography.
+-  Love transforming creative ideas into practical projects.
+-  Enjoy teamwork, leadership, and collaboration.
+-  Always learning and exploring new technologies.
 
 ---
 
-## 🚀 What I Do
+##  What I Do
 
 | Area | Description |
 |:---|:---|
-| 🌐 **Web Development** | Building and customizing websites with AI-assisted workflows. |
-| 🤖 **AI & Digital Creativity** | Creating AI-powered educational videos, visuals, and digital content. |
-| 📚 **E-Learning Development** | Designing interactive lessons, digital books, activities, and assessments. |
-| 🎨 **UI/UX Design** | Creating cohesive visual identities, layouts, and user-friendly interfaces. |
+|  **Web Development** | Building and customizing websites with AI-assisted workflows. |
+|  **AI & Digital Creativity** | Creating AI-powered educational videos, visuals, and digital content. |
+|  **E-Learning Development** | Designing interactive lessons, digital books, activities, and assessments. |
+|  **UI/UX Design** | Creating cohesive visual identities, layouts, and user-friendly interfaces. |
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
-### 💻 Web Development
+### Web Development
 
 <p>
 <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
@@ -65,7 +65,7 @@ My workflow combines creative thinking, visual design, and AI-assisted developme
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
-### 🤖 AI & Creative Technologies
+###  AI & Creative Technologies
 
 <p>
 <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
@@ -76,7 +76,7 @@ My workflow combines creative thinking, visual design, and AI-assisted developme
 <img src="https://img.shields.io/badge/Canva_AI-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
 
-### 🎨 Design & Video Editing
+###  Design & Video Editing
 
 <p>
 <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
@@ -85,7 +85,7 @@ My workflow combines creative thinking, visual design, and AI-assisted developme
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
 
-### 📚 E-Learning & Educational Technology
+###  E-Learning & Educational Technology
 
 <p>
 <img src="https://img.shields.io/badge/Articulate_Storyline-2C8C99?style=for-the-badge" />
@@ -96,9 +96,9 @@ My workflow combines creative thinking, visual design, and AI-assisted developme
 
 ---
 
-## 🌟 Featured Project
+##  Featured Project
 
-### 🧶 BOHO SOUL — Handmade Macramé Store
+###  BOHO SOUL — Handmade Macramé Store
 
 A WordPress e-commerce project focused on handmade macramé products, combining an elegant visual identity with a functional shopping experience.
 
@@ -126,7 +126,7 @@ A WordPress e-commerce project focused on handmade macramé products, combining 
 
 ---
 
-## 🌱 Currently Exploring
+##  Currently Exploring
 
 - Improving my web development and programming skills.
 - Learning Git and GitHub workflows.
@@ -137,7 +137,7 @@ A WordPress e-commerce project focused on handmade macramé products, combining 
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm always happy to connect with creative people, explore new ideas, learn from others, and collaborate on meaningful projects.
 
